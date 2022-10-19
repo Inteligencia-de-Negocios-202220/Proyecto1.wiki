@@ -7,4 +7,4 @@ Bienvenidos a la wiki del Proyecto 1 del grupo 18 de Inteligencia de Negocios-20
 [Link]
 
 # Presentación
-[Link]
+[Presentación en Canva](https://www.canva.com/design/DAFPbBO-DPs/uYmLIxnTqzkHrJUmnaE5JQ/view?utm_content=DAFPbBO-DPs&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
